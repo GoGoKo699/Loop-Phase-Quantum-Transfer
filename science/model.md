@@ -15,7 +15,7 @@ Measure time in inverse hopping units and set $`\hbar=1`$. The vacuum is station
 
 Both classes permit time dependence, rapid switching and detuning. No limit on total duration is imposed in the supremum. Finite protocols count the entire time from preparation at the source. There are no extra edges, protected intermediate memories, measurements, feedback or injections. An effective Hamiltonian produced by driving real couplers must obey the comparison through its actual microscopic pulses.
 
-For nonzero links define the loop phase by the argument of $`H_{ba}H_{cb}H_{ac}`$. The product is invariant under rephasing site states. Real signs give zero or $`\pi`$. Taking all three forward hoppings equal to $`i`$ in the order $`a,b,c`$ gives $`\pi/2`$. A constant change of basis can put all the nontrivial phase on the shortcut. The phases on the terminal links can always be removed.
+For nonzero links define the loop phase by the argument of $`H_{ba}H_{cb}H_{ac}`$. The product is invariant under rephasing site states. Real signs give zero or $`\pi`$. Taking all three forward hoppings equal to $`i`$ in the order $`a,b,c`$ gives $`\pi/2`$. For fixed hopping phases a constant change of basis can make both contacts and the two short links of each triangle real, leaving each loop phase on its shortcut.
 
 ## Independent decay
 

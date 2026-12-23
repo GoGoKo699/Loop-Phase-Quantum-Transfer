@@ -6,7 +6,7 @@ The reference vector is an auxiliary solution of the linear equation.
 All reported yields start with a single localized excitation and include loss.
 """
 
-from math import atan2, sin, sinh, sqrt
+from math import atan2, exp, sin, sinh, sqrt
 
 import numpy as np
 from scipy.integrate import solve_ivp

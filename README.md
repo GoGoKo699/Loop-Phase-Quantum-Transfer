@@ -28,7 +28,7 @@ At fixed positive loss both yields eventually drop below half. When per-cell los
 
 1. [Model and receiver channel](science/model.md) defines the controls, the loop phase and the unconditional observable.
 2. [The all-waveform bound](science/bounds.md) reduces the control problem to two three-dimensional eigenvalue calculations.
-3. [Matching pulses](science/controls.md) prove sharpness and bounds the finite-time deficit.
+3. [Matching pulses](science/controls.md) prove sharpness and bound the finite-time deficit.
 4. [Capacity window](science/capacity.md) translates the result into operational loss thresholds.
 5. [Finite pulse and calibration](science/pulse.md) gives a reproducible example, a phase tolerance and a separate time-dependent error bound.
 
