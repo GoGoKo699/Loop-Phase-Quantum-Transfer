@@ -1,0 +1,16 @@
+# Loop Phase Quantum Transfer
+
+The question is whether a phase around a triangular loop lets a single-rail qubit channel carry quantum information when every real signed hopping waveform fails.
+
+Start with README.md for the five-site example. Use these files for the scientific details.
+
+- science/model.md defines the graph, independent local losses, fixed basis, per-edge magnitude caps and the receiver channel. The one-excitation block is unnormalized.
+- science/bounds.md proves the exact upper bounds for real and complex couplings and explains nonattainment. The real spectral test retains the phase constraint around the loop.
+- science/controls.md constructs the matching pulses and proves the finite-time relative guarantee. The initial state of the experiment is localized. Only the mathematical comparison vector has a tail.
+- science/capacity.md derives the window for independent channel uses and distinguishes fixed positive loss from inverse-length loss.
+- science/pulse.md specifies the four contact settings, the constant phase-error certificate and a separate perturbation budget for repeatable drift.
+- references/RELATED_WORK.md and references/references.bib attribute the earlier triangular walks, control methods and amplitude-damping theorem.
+- learning/PRESKILL_BRIDGE.md translates Chapter 3 of Preskill’s 2018 notes. learning/MILESTONES.md gives 10 background and 20 narrative milestones.
+- verification/README.md gives commands and expected results. Use verification/certify_pulse.py for the rational certificate and verification/check_chain.py for the finite numerical tests.
+
+Keep the distinct scopes together. Every shared site has twice the per-cell loss rate. The capacity is unassisted and per independent use. Time is expressed in inverse hopping units. The four-stage pulse is a finite witness, while the sharp optima are suprema over duration.
