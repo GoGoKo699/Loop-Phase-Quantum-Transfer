@@ -2,7 +2,7 @@
 
 The [upper bound](bounds.md) suggests a way to move the excitation. Keep a weak, steady current in the triangles, feed it from the source and collect it in the receiver. Only the two terminal strengths need to vary. We first construct a comparison solution with small auxiliary amplitudes, then prove a relative guarantee for the **same pulses from a localized input**.
 
-Fix $`k\gt0`$ and a control class. Use its $`m=e^{2d}`$, $`x=\sinh d`$ and $`y=\sinh(2d)`$. Orient each internal edge from earlier to later in the order $`a,b,c`$.
+Fix $`k\gt0`$ and a control class. Use its $`m=e^{2d}`$, $`x=\sinh d`$ and $`y=\sinh(2d)`$. Orient internal edges in the order $`a,b,c`$.
 
 ## Match a cell
 

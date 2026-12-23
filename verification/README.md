@@ -15,7 +15,8 @@ To install numerical dependencies in an active virtual environment, use `python3
 
 ```text
 Certified 0.50345503290754 < arrival < 0.50345503290755
-Certified |phase| <= 0.154802 rad. Unique positive crossing before 0.154803 rad.
+Certified |phase| <= 0.154802 rad.
+First positive crossing lies between 0.154802 and 0.154803 rad.
 ```
 
 Here phase means the constant offset from the intended loop phase. The proof explains why the estimates cover the entire interval. The assertion about a general time-dependent error budget uses the ordinary propagator norm and a separate amplitude margin.

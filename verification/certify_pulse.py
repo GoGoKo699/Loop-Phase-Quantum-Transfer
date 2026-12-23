@@ -56,4 +56,5 @@ def value(z):
     return sum(c*z**(2*j) for j,c in enumerate(C))
 assert value(Q('.154802'))-error > Q('.500000005')
 assert value(Q('.154803'))+error < Q('.499999965')
-print('Certified |phase| <= 0.154802 rad. Unique positive crossing before 0.154803 rad.')
+print('Certified |phase| <= 0.154802 rad.')
+print('First positive crossing lies between 0.154802 and 0.154803 rad.')

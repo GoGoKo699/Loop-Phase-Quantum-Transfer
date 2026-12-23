@@ -30,7 +30,7 @@ W=\sum_v w_v |z_v|^2=\|q\|^2.
 
 Each physical site appears once in this sum. The contribution of a current from $`u`$ to $`v`$ to its derivative is $`(w_v-w_u)J_{uv}`$. Terminal edges drop out because their ends have equal weights. Diagonal fields commute with all weights.
 
-Write $`x=\sinh d`$ and $`y=\sinh(2d)`$. For a short edge, $`(w_v-w_u)/\sqrt{w_uw_v}=2x`$ in the forward direction. The shortcut gives $`2y`$. Substituting the [current formula](model.md) gives, with $`q^{(j)}`$ the three cell entries,
+Write $`x=\sinh d`$ and $`y=\sinh(2d)`$. For a short edge, $`(w_v-w_u)/\sqrt{w_{u}w_{v}}=2x`$ in the forward direction. The shortcut gives $`2y`$. Substituting the [current formula](model.md) gives, with $`q^{(j)}`$ the three cell entries,
 
 ```math
 \dot W=\sum_{j=1}^n (q^{(j)})^\dagger(2K_j-kI)q^{(j)} .
